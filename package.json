@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-jarvis",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.19",
+    "baileys": "^6.7.19",
+    "pino": "^9.9.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
